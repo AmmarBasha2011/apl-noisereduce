@@ -1,0 +1,20 @@
+{
+  "name": "noisereduce",
+  "package": "noisereduce",
+  "version": "1.0.0",
+  "title": "مكتبة noisereduce — مكتبة noisereduce للغة APL للغة APL",
+  "description": "مكتبة noisereduce للغة APL. كلمات عربية للغة APL تلف حزمة noisereduce.",
+  "entry": "noisereduce_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "noisereduce"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "noisereduce"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-noisereduce"
+}
